@@ -1,0 +1,64 @@
+#imagem{
+    width: 400px;
+    height: 300px;
+    border-radius: 80%;
+    border: 5px solid lch(69.5% 43.44 42.83)
+
+} 
+.item{
+    color: lightcoral;
+    
+}
+.nome{
+    font-size: 25px;
+    color: lightcoral;
+
+}
+.tit{
+    font-size: 30px;
+    
+}
+.lista{
+    color: rgb(240, 222, 165);
+
+}
+
+nav{
+    background-color: lightcoral;
+    padding: 10px;
+    text-align: center;
+
+}
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+nav ul li{
+color: aliceblue;
+    display: inline;
+    margin-right: 20px;
+}
+nav ul li a{
+color: rgb(245, 222, 148);
+text-decoration: none;
+}
+header{
+    background-color: rgb(240, 222, 165);
+    padding: 20px;
+    text-align: center;
+}
+img:hover{
+    transform:scale(1.1);
+    transition: transform 0.3s ease;
+}
+nav ul li a:hover{
+    color: lemonchiffon;
+}
+
+.Rod{
+    background-color: lightcoral;
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    text-align: center;
+}
